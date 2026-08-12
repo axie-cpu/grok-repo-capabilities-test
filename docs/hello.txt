@@ -1,0 +1,2 @@
+Hello from the GitHub connector single-file write test.
+Created: 2026-08-12
